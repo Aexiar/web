@@ -85,4 +85,10 @@ export const customIcon = {
   "小米": localIcon("../../../public/iconify/xiaomi.svg"),
   "fnm": localIcon("../../../public/iconify/fnm.svg"),
   "mise": localIcon("../../../public/iconify/mise.svg"),
+  "cjs": localIcon("../../../public/iconify/cjs.svg"),
+  "esm": localIcon("../../../public/iconify/esm.svg"),
+  "async": localIcon("../../../public/iconify/async.svg"),
+  "异步": localIcon("../../../public/iconify/async.svg"),
+  "sync": localIcon("../../../public/iconify/sync.svg"),
+  "同步": localIcon("../../../public/iconify/sync.svg"),
 }
