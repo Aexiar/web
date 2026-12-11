@@ -74,6 +74,11 @@
       "vite": "6.4.3"
     },
     "packageExtensions": {
+      "@nolebase/vitepress-plugin-enhanced-readabilities@2.18.2": {
+        "dependencies": {
+          "@vueuse/core": "12.8.2"
+        }
+      },
       "@vitest/browser": {
         "peerDependencies": {
           "vite": "^6"

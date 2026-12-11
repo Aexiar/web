@@ -18,7 +18,7 @@ overrides:
   preact: 10.29.8
   vite: 6.4.3
 
-packageExtensionsChecksum: sha256-Ttt6E2/CBpDdXt+B9q3Y4oLa2zKF4aos+vpY91CmsKA=
+packageExtensionsChecksum: sha256-d2IPeN6tCKUBAahylnt1TxuynTP0EW/fGMmPDQwT2AU=
 
 importers:
 
@@ -84,7 +84,7 @@ importers:
         version: 0.22.3(markdown-it@14.2.0)
       '@nolebase/vitepress-plugin-enhanced-readabilities':
         specifier: ^2.18.2
-        version: 2.18.2(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))(vue@3.5.41(typescript@5.9.3))
+        version: 2.18.2(typescript@5.9.3)(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))(vue@3.5.41(typescript@5.9.3))
       '@nolebase/vitepress-plugin-highlight-targeted-heading':
         specifier: ^2.18.2
         version: 2.18.2(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))
@@ -3474,14 +3474,16 @@ snapshots:
       vitepress: 1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0)
       vue: 3.5.41(typescript@5.9.3)
 
-  '@nolebase/vitepress-plugin-enhanced-readabilities@2.18.2(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))(vue@3.5.41(typescript@5.9.3))':
+  '@nolebase/vitepress-plugin-enhanced-readabilities@2.18.2(typescript@5.9.3)(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))(vue@3.5.41(typescript@5.9.3))':
     dependencies:
       '@iconify-json/carbon': 1.2.14
       '@iconify-json/icon-park-outline': 1.2.4
       '@nolebase/ui': 2.18.2(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))(vue@3.5.41(typescript@5.9.3))
+      '@vueuse/core': 12.8.2(typescript@5.9.3)
       less: 4.4.2
       vitepress: 1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0)
     transitivePeerDependencies:
+      - typescript
       - vue
 
   '@nolebase/vitepress-plugin-highlight-targeted-heading@2.18.2(vitepress@1.6.4(@algolia/client-search@5.41.0)(@types/node@26.2.0)(jiti@2.6.1)(less@4.4.2)(markdown-it-mathjax3@5.2.0)(postcss@8.5.26)(sass@1.102.0)(search-insights@2.17.3)(terser@5.50.0)(typescript@5.9.3)(yaml@2.9.0))':
